@@ -45,7 +45,9 @@ The communication between DAQExpert and ExpertController is synchronous. Numerou
 * DAQExpert tries to recover and finds more fundamental problem few snapshots later and want's to issue another recovery while old one is in progress
 * DAQExpert tries to recover but problem spontaneously fixes itself for any reason
 
+The communication sequence diagram shows the interaction between 3 components taking part in whole recovery situation: DAQExpert, ExpertController and Dashboard.
 
+![](https://raw.githubusercontent.com/cmsdaq/DAQController/master/src/main/resources/static/sequence-general.png)
 
 ## Contract
 
